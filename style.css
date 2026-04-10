@@ -1,0 +1,40 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.output-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 450px;
+}
+
+.label {
+    font-weight: bold;
+    color: #333;
+}
+
+.data-value {
+    font-family: monospace;
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.highlight {
+    color: #6f42c1; /* Purple signifier color */
+}
+
+.explanation {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+    color: #555;
+    font-style: italic;
+}
